@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi 👋 I'm Divya
 
-<!--
-**divya-sontakke/divya-sontakke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Engineering Graduate  
+💻 Interested in Software, Embedded, or IoT domains.  
+🚀 Learning Java, Python & DSA  
 
-Here are some ideas to get you started:
+🛠 Skills:
+- Python, C
+- HTML, CSS
+- MATLAB, Verilog
+- Arduino IDE, PCB Designing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 Projects:
+- Vehicle Engine Stop System with Traffic Signal Break Detection System
+- Smart Dustbin using Arduino 
+
+📫 Contact:
+- LinkedIn: https://www.linkedin.com/in/divya-sontakke
+- Email: divyasontakke06@gmail.com
